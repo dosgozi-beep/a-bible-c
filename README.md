@@ -5,3 +5,5 @@
 公開ページ：https://dosgozi-beep.github.io/a-bible-c/
 
 教会の案内と出版社名は仮のものです。
+
+音声：VOICEVOX Nemo
